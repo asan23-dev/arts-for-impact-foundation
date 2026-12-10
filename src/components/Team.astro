@@ -1,0 +1,54 @@
+<section class="team band" id="team">
+  <div class="w">
+    <div class="top"><h2>The people behind the ripple</h2><p>Artists, storytellers and builders who make work as well as manage it.</p></div>
+    <article class="lead-p">
+      <img src="/team/akolo.jpg" alt="Akolo Anthony James" width="861" height="1076" loading="lazy">
+      <div class="txt">
+        <span class="role">Executive Director · Initiative Lead, Beyond the Ballot</span>
+        <h3>Akolo Anthony James</h3>
+        <p>Akolo is a narrative strategist specialising in research and story development for documentaries, corporate communications and non-profit storytelling. As Creative Coordinator and Researcher at Core Productions, he researched, co-produced and co-directed two major documentaries: <i>Ford Foundation: Office of West Africa @ 65</i> and <i>Takum: The Legacy</i>.</p>
+        <p>A playwright, poet and music producer, he has staged three original plays, including a musical, at the Jos and Abuja International Festivals of Theatre. He co-founded the Media Associates International (MAI) Poetry Group and is Editor-in-Chief and Project Coordinator of the MAI-funded anthology <i>Still: Poems of Peace in Times of Turmoil</i>, for which he also composes and produces music for spoken-word adaptations.</p>
+        <p>Since 2010 he has turned research on Nigeria's Middle Belt crises into more than 150 radio drama episodes for peacebuilding and conflict transformation, working with the EU, GIZ, Search for Common Ground and the Centre for Journalism Innovation and Development (CJID).</p>
+      </div>
+    </article>
+    <div class="crew">
+      <article>
+        <img src="/team/abaka.jpg" alt="Abaka James" width="364" height="455" loading="lazy">
+        <div class="txt"><span class="role">Programmes Officer</span><h3>Abaka James</h3>
+        <p>Cynthia James, known by her stage name Abaka, is a Theatre and Film Arts graduate of the University of Jos. A creative storyteller with a passion for singing, dancing, acting, culture and film, she brings confidence, grace, purpose, faith and joy to her work and to every new opportunity.</p></div>
+      </article>
+      <article>
+        <img src="/team/neri.jpg" alt="Neri Martins" width="720" height="900" loading="lazy">
+        <div class="txt"><span class="role">Creative Coordinator</span><h3>Neri Martins</h3>
+        <p>Oluwasegun Neri Martins is a multidisciplinary creative from Jos with roots in Lagos: a singer-songwriter, music producer, graphic designer and dance choreographer. His Afropop, hip-hop and alternative sound explores faith, love, purpose and identity. True to his name, which means "light bearer", he makes honest, distinctive work that illuminates ideas.</p></div>
+      </article>
+      <article>
+        <img src="/team/kemi.jpg" alt="Kemi Meseko" width="479" height="599" loading="lazy">
+        <div class="txt"><span class="role">Tech and Content Supervisor</span><h3>Kemi Meseko</h3>
+        <p>Kemi is a software engineer who leads the Foundation's technology, content and social media. She builds responsive, user-friendly web applications with JavaScript, React, Bootstrap and Tailwind CSS, and brings experience in technical project coordination, content planning and digital communication.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+.team{padding-top:0}
+.team .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px;border-top:2px solid var(--line);padding-top:clamp(40px,5vw,72px)}
+.team .top p{margin:0;max-width:30em}
+.lead-p{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);background:var(--ind);color:var(--lin);margin-bottom:24px}
+.lead-p img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;align-self:start}
+.lead-p .txt{padding:clamp(24px,4vw,48px) clamp(20px,4vw,48px) clamp(24px,4vw,48px) 0}
+.role{font:800 14px Syne,sans-serif;color:var(--emb);display:block;margin-bottom:6px}
+.lead-p .role{color:var(--och)}
+.team h3{font-size:clamp(24px,2.6vw,32px)}
+.lead-p p{color:#e4dccb;font-size:16px;margin:14px 0 0}
+.crew{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.crew article{background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column}
+.crew img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;display:block;border-bottom:2px solid var(--line)}
+.crew .txt{padding:22px 22px 26px}
+.crew h3{font-size:24px}
+.crew p{margin:10px 0 0;font-size:16px;color:var(--soft)}
+@media(max-width:900px){.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.lead-p{grid-template-columns:1fr}.lead-p img{max-width:420px}.lead-p .txt{padding:0 20px 28px}}
+@media(max-width:560px){.crew{grid-template-columns:1fr}}
+</style>

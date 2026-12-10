@@ -1,0 +1,29 @@
+<section class="prog band" id="programmes">
+  <div class="w">
+    <div class="top"><h2>What we do</h2><p>Seven programmes that take an artist from a first idea to a full audience. Artists can join at any stage.</p></div>
+    <ol class="path">
+      <li><span>Step 1</span><h3>Workshops</h3><p>Training in craft, storytelling, business and artists' rights.</p></li>
+      <li><span>Step 2</span><h3>Arts Hubs</h3><p>Shared creative spaces and equipment to make the work.</p></li>
+      <li><span>Step 3</span><h3>Residencies</h3><p>Time and mentorship to develop original work.</p></li>
+      <li><span>Step 4</span><h3>Recordings</h3><p>Professional production of music, film and audio content.</p></li>
+      <li><span>Step 5</span><h3>Performances</h3><p>Live showcases, festivals and community tours.</p></li>
+      <li><span>Step 6</span><h3>Commissioning</h3><p>Commissions and seed grants for selected artists.</p></li>
+      <li><span>Step 7</span><h3>Distribution</h3><p>Partnerships with media, schools, communities and digital platforms.</p></li>
+      <li class="end"><p>One pathway, from first idea to a full audience.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style is:global>
+.prog .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:40px}
+.prog .top p{margin:0;max-width:32em}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.path li{background:var(--card);border:2px solid var(--line);padding:24px 22px 26px;display:flex;flex-direction:column;gap:8px;position:relative}
+.path li span{font:800 13px Syne,sans-serif;color:var(--emb)}
+.path li h3{font-size:22px}
+.path li p{margin:0;font-size:16px;color:var(--soft)}
+.path li.end{background:var(--ind);border-color:var(--ind);color:var(--lin);justify-content:center}
+.path li.end p{font:italic 400 22px/1.3 Fraunces,serif;color:var(--lin)}
+@media(max-width:980px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.path,.prog .top{grid-template-columns:1fr}}
+</style>

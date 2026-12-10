@@ -1,0 +1,42 @@
+<script is:inline>
+  // Paste your Formspree endpoint here, e.g. 'https://formspree.io/f/xxxxxxx'. Empty = preview mode.
+  const ENDPOINT = '';
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const titles = {artist:'Apply as an artist', writer:'Submit to the Gender Dignity Series', btb:'Join Beyond the Ballot', volunteer:'Volunteer with us', news:'Get our newsletter'};
+  const notes = {artist:'Tell us about your work', writer:'Is it a short story, poem or spoken word? Paste the text or a link, and add a two-line bio and your pen name if you use one.', btb:'Where are you based? Would you like Residency updates, to be a Dignity Advocate, or to host a Dignity Circle?', volunteer:'How would you like to help?'};
+  const btns = [...document.querySelectorAll('.ways button')];
+  const title = document.getElementById('formTitle'), af = document.getElementById('artistFields');
+  const nw = document.getElementById('noteWrap'), msg = document.getElementById('msg');
+  let kind = 'artist';
+  const set = k => {
+    kind = k;
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k)));
+    title.textContent = titles[k];
+    af.style.display = k === 'artist' ? '' : 'none';
+    nw.style.display = k === 'news' ? 'none' : '';
+    if (notes[k]) nw.firstChild.textContent = notes[k];
+    msg.hidden = true;
+  };
+  btns.forEach(b => b.addEventListener('click', () => set(b.dataset.k)));
+  document.querySelectorAll('[data-join]').forEach(a => a.addEventListener('click', () => set(a.dataset.join)));
+  document.querySelectorAll('a[href="#submit"]').forEach(a => a.addEventListener('click', () => set('writer')));
+  document.getElementById('joinForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = document.getElementById('fName'), m = document.getElementById('fEmail');
+    if (!n.value.trim() || !/^\S+@\S+\.\S+$/.test(m.value)) {
+      msg.textContent = 'Please add your name and a valid email address.';
+    } else if (ENDPOINT) {
+      msg.textContent = 'Sending...';
+      const data = new FormData(e.target); data.append('kind', kind);
+      fetch(ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: data })
+        .then(r => { msg.textContent = r.ok ? 'Thank you, ' + n.value.trim() + '. We have your message.' : 'Something went wrong. Please try again or email us.'; msg.hidden = false; })
+        .catch(() => { msg.textContent = 'Network error. Please try again.'; msg.hidden = false; });
+      return;
+    } else {
+      msg.textContent = 'Thank you, ' + n.value.trim() + '. This is a preview, so the form is not connected yet and nothing was sent.';
+    }
+    msg.hidden = false;
+  });
+}
+</script>

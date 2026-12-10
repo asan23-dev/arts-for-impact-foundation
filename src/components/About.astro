@@ -1,0 +1,30 @@
+<section class="about band" id="about">
+  <div class="w">
+    <div>
+      <h2>Who we are</h2>
+      <p class="lead it">An edutainment platform for young African artists.</p>
+      <p>We work across music, literature, theatre and film, and the eclectic pieces that combine them. Our artists' work entertains first, and it also builds self-worth and shapes African identity. People who engage with it are more likely to treat themselves and others with respect, and to expect fair treatment in return.</p>
+      <p>We serve artists and audiences across the African continent.</p>
+      <ul class="forms" aria-label="Our art forms"><li>Music</li><li>Literature</li><li>Theatre</li><li>Film</li><li>Hybrid works</li></ul>
+    </div>
+    <div class="vm">
+      <div><h3>Our vision</h3><p>To build generations of artists and timeless works that nurture self-worth and identity, and re-engineer Africa's progress.</p></div>
+      <div><h3>Our mission</h3><p>To empower young African artists with the resources, spaces and expertise to produce art that positively shapes the African identity.</p></div>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+.about .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.about .lead{font-size:clamp(24px,2.6vw,32px);line-height:1.25;margin:20px 0 0;color:var(--ink)}
+.about p{max-width:36em}
+.forms{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;padding:0;list-style:none}
+.forms li{border:2px solid var(--line);padding:8px 16px;font:700 15px Syne,sans-serif}
+.forms li:last-child{background:var(--emb);border-color:var(--emb);color:var(--blk)}
+.vm{display:grid;gap:16px}
+.vm div{padding:28px;color:var(--lin);background:var(--ind)}
+.vm div+div{background:var(--emb);color:var(--blk)}
+.vm h3{font-size:15px;margin-bottom:10px}
+.vm p{font:italic 400 22px/1.35 Fraunces,serif;margin:0}
+@media(max-width:760px){.about .w{grid-template-columns:1fr}}
+</style>

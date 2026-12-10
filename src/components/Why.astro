@@ -1,0 +1,29 @@
+<section class="why band" id="why">
+  <div class="w">
+    <div class="top"><h2>Why we exist</h2><p>Africa does not lack resources. It lacks leadership that drives change, and a public that expects it.</p></div>
+    <div class="probs">
+      <article><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="24" width="40" height="8" fill="#D2401F"/><rect x="8" y="38" width="40" height="8" fill="#EFE7D8" opacity=".35"/><rect x="8" y="10" width="40" height="8" fill="#EFE7D8" opacity=".35"/></svg><h3>Weak leadership</h3><p>Weak leadership survives on messaging that presents the status quo as the best we can be.</p></article>
+      <article><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 44 H48" stroke="#EFE7D8" stroke-width="3" opacity=".5"/><path d="M12 44 V34 M22 44 V30 M32 44 V36 M42 44 V32" stroke="#C98A1E" stroke-width="6"/><path d="M8 14 H48" stroke="#D2401F" stroke-width="3" stroke-dasharray="4 4"/></svg><h3>Low expectations</h3><p>Generations have been taught to see a better life as a privilege, not a right, and so are less likely to hold leaders to account.</p></article>
+      <article><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="12" width="44" height="32" fill="none" stroke="#EFE7D8" stroke-width="3"/><path d="M23 21 L23 35 L35 28 Z" fill="#D2401F"/></svg><h3>A content gap</h3><p>Entertainment is growing, but too little of it educates, documents the present or casts a vision for the future.</p></article>
+    </div>
+    <div class="answer">
+      <q>Art that shows people they deserve better, and equips them to ask for it.</q>
+      <p>We provide the space, resources, skills and platforms for artists to create edutaining work that speaks to the self-esteem of Africans, so that people expect better from their leaders and from one another.</p>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+.why{background:var(--blk);color:var(--lin)}
+.why .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.why .top p{max-width:30em;margin:0;color:#cfc6b5}
+.probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#ffffff26}
+.probs article{background:var(--blk);padding:32px 28px 36px}
+.probs svg{width:56px;height:56px;margin-bottom:18px}
+.probs h3{font-size:24px;margin-bottom:12px}
+.probs p{margin:0;color:#d9d1c1}
+.answer{margin-top:56px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;border-top:2px solid var(--emb);padding-top:40px}
+.answer q{font:italic 400 clamp(26px,3.2vw,40px)/1.2 Fraunces,serif;color:var(--lin);quotes:none}
+.answer p{margin:0;color:#d9d1c1}
+@media(max-width:820px){.probs,.answer{grid-template-columns:1fr}}
+</style>
